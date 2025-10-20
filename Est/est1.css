@@ -1,0 +1,35 @@
+*{
+    background-color: #BBC5FC;
+    margin: 0px; 
+    padding: 0px;
+}
+.padre{
+    background-color: #8F9FFA;
+    padding: 5px;
+    margin: 5px;
+    height: 550px;
+}
+.titulo{
+    background-color: #6379F8;
+    margin: 5px;
+    height: 15%;
+    text-align: center;
+}
+.contenido{
+    background-color: #E7EAFE;
+    margin: 5px;
+    height: 70%;
+}
+.imagenes{
+    justify-content: center;
+}
+.titulo li{
+    display: inline;
+    text-decoration: none;
+}
+.pie{
+    background-color: #6379F8;
+    margin: 5px;
+    height: 10%;
+    text-align: center;
+}
